@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:09.110
+The Close control stays at the top as a long canvas list scrolls. It stays available in Inbox too, so the sidebar can be closed without scrolling back.
+
+00:00:10.498 --> 00:00:23.298
+Here the opening handoff is briefly delayed to show the race. Typing starts in Search before that handoff resumes. The search field keeps focus, so the sidebar cannot pull the cursor away from the new work.
+
+00:00:24.265 --> 00:00:35.065
+This brief overlap is paused so it can be inspected. The project switcher is above the preview. One Escape now closes that dialog first, leaving the preview and project in place.

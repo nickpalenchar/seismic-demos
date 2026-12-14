@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.351 --> 00:00:10.551
+The desktop menu now sits beside the project switcher on Windows and Linux too. These are the Windows and Linux layouts, shown in the browser with the desktop platform selected.
+
+00:00:11.529 --> 00:00:21.929
+A card is open when the pointer previews the menu. Escape dismisses just the preview, even while keyboard focus stays in the project. The card remains open, ready to continue.
+
+00:00:22.882 --> 00:00:33.042
+Enter keeps the menu open and moves focus to its Close button. Holding that key no longer closes the menu again. Release it and press Enter once more to close the menu normally.

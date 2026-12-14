@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.358 --> 00:00:13.558
+The desktop menu button remains reachable while a card is open. Hover previews the menu, and a click keeps it open beside the project. Its expanded state now follows the preview, so assistive technology can announce it correctly.
+
+00:00:14.537 --> 00:00:25.497
+Escape dismisses the preview. Holding that same key leaves the card open, rather than closing the work underneath it. A new press after releasing the key can close the card normally.
+
+00:00:26.520 --> 00:00:37.480
+When a window becomes narrow, the hover preview closes. Widening it again keeps the menu closed until the pointer returns to its button. An old hover cannot bring it back unexpectedly.
+
+00:00:38.909 --> 00:00:50.909
+In a narrow window, the project switcher keeps keyboard focus when the menu shortcut is pressed. Typing continues in the search field. Once the dialog closes, the shortcut opens the dropdown normally.

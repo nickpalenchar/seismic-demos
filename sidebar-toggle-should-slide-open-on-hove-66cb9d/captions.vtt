@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.352 --> 00:00:09.272
+The menu’s button at the top left is now three lines, beside the Seismic logo. The menu itself is hidden, so the project has the whole window.
+
+00:00:10.230 --> 00:00:21.350
+Pointing at the button slides the menu in, over the project, for a quick look. The project stays where it is. The tooltip says what a click does, and its shortcut: Command backslash.
+
+00:00:22.302 --> 00:00:29.142
+The menu stays while the pointer is on it, so its entries can be reached. Once the pointer leaves, it slides away again.
+
+00:00:30.096 --> 00:00:41.376
+A click on the button keeps the menu open, docked beside the project, which moves over to make room. The three lines leave the bar. In their place, the menu has a panel button of its own at its top.
+
+00:00:42.330 --> 00:00:55.770
+That panel button closes the menu, and the three lines come back. The same works from the keyboard: Command backslash keeps the menu open, and pressed again closes it. On Windows and Linux it is Control backslash.
+
+00:00:56.724 --> 00:01:05.564
+In the Mac app, the window’s traffic lights take the top left corner. There the three lines float at the start of the project’s row, right before the project switcher.
+
+00:01:06.521 --> 00:01:14.721
+Pointing at it slides the menu in below the row, and a click keeps it open. Its panel button then sits right after the traffic lights.
+
+00:01:15.676 --> 00:01:24.316
+So the menu is three lines everywhere: point at it for a look, click or press Command backslash to keep it open, and close it from its own panel button.

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.356 --> 00:00:15.436
+With the menu button focused, Command backslash opens the sidebar and puts focus on its Close button. Tab continues through the sidebar. The shortcut closes it again and returns focus to the menu button. Windows and Linux use Control backslash.
+
+00:00:16.419 --> 00:00:28.419
+In a narrow window, the menu opens as a dropdown. Widening the window replaces it with the docked sidebar. Focus now lands on the sidebar’s Close button, so keyboard navigation can continue from there.
+
+00:00:29.412 --> 00:00:35.092
+The hover preview keeps the same glass surface, using the shared shadow in light and dark appearances.

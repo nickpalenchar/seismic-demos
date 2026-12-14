@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.353 --> 00:00:13.393
+Before the fix. The Configure section at the foot of the left menu sits in a lighter, almost white box. And the menu scrolls sideways: a swipe to the side pans it into empty space, past the edge of its entries.
+
+00:00:14.349 --> 00:00:24.269
+After the fix. Configure takes the same glass as the rest of the menu, separated only by a thin line. It stays pinned at the foot: only the list above it scrolls.
+
+00:00:25.220 --> 00:00:30.900
+A swipe to the side now does nothing, here and on the pages that slide in, such as Appearance.

@@ -1,0 +1,182 @@
+{
+  "title": "Left menu: peek on hover, keep open on click",
+  "text": "The left menu's button is now a three-line menu icon. Hovering it slides the menu in over the project for a quick look, and it slides away once the pointer leaves. A click (or ⌘\\ / Ctrl+\\) keeps the menu open beside the project, and a panel button at its top closes it again. In the Mac app the button sits at the start of the project row, before the project switcher.",
+  "chapters": [
+    [
+      0,
+      "Three lines"
+    ],
+    [
+      9.88,
+      "A look on hover"
+    ],
+    [
+      21.95,
+      "It stays while the pointer is on it"
+    ],
+    [
+      29.75,
+      "A click keeps it open"
+    ],
+    [
+      41.98,
+      "Closing it again"
+    ],
+    [
+      56.37,
+      "In the Mac app"
+    ],
+    [
+      66.17,
+      "Hover and click in the app"
+    ],
+    [
+      75.33,
+      "Recap"
+    ]
+  ],
+  "pr": null,
+  "commit": {
+    "url": "https://github.com/nickpalenchar/seismic/compare/96f8228c03877406d28e583ecd36326132995101...72f160d898c806e5b22f896c8749fb7bf1f70332",
+    "several": true
+  },
+  "first": "2026-12-14T03:37:04.647Z",
+  "at": "2026-12-14T03:37:04.647Z",
+  "source": "a908982928223fd31db7a914d0a31291a8589aa01da4ec4c8137b96bd4fb2205",
+  "language": "en",
+  "by": "Nick Palenchar",
+  "more": [
+    {
+      "title": "Desktop menu and keyboard fixes",
+      "text": "The menu sits beside the project switcher across desktop platforms. Escape dismisses a menu preview while keeping the current work open. Holding Enter after opening the sidebar keeps it locked until a fresh activation closes it.",
+      "chapters": [
+        [
+          0,
+          "Beside the project on Windows and Linux"
+        ],
+        [
+          11.18,
+          "Escape leaves the card open"
+        ],
+        [
+          22.53,
+          "Holding Enter keeps the menu locked"
+        ]
+      ],
+      "dir": "2",
+      "handed": "2026-12-13T16:01:41.119Z",
+      "at": "2026-12-14T03:37:04.647Z",
+      "source": "e025645dcab43b7f0084e58f9f8232b98719a9cefcf7fb999f7c9d7ca314e27d"
+    },
+    {
+      "title": "Keep your place in the menu",
+      "text": "Keyboard focus follows the menu when its shortcut opens or closes the sidebar. Widening an open dropdown moves focus to the new sidebar control so navigation can continue. The hover preview uses the shared shadow in light and dark appearances.",
+      "chapters": [
+        [
+          0.01,
+          "The shortcut carries focus with it"
+        ],
+        [
+          16.07,
+          "Resizing keeps your place"
+        ],
+        [
+          29.06,
+          "The preview uses the shared shadow"
+        ]
+      ],
+      "dir": "3",
+      "handed": "2026-12-13T19:54:26.266Z",
+      "at": "2026-12-14T03:37:04.647Z",
+      "source": "535d3e18971f1b6eaad76326b157de4401b6c5dbe3f72bef0174f0c43219a271"
+    },
+    {
+      "title": "Preview the menu without interrupting your work",
+      "text": "The desktop menu stays reachable while a card is open, and its expanded state follows the preview. Holding Escape dismisses the preview without closing the work underneath. Resizing clears an old hover, and dialogs keep keyboard focus when the menu shortcut is pressed.",
+      "chapters": [
+        [
+          0.01,
+          "Reach the menu with a card open"
+        ],
+        [
+          14.19,
+          "Holding Escape dismisses only the preview"
+        ],
+        [
+          26.17,
+          "Resizing clears the old preview"
+        ],
+        [
+          38.56,
+          "Dialogs keep the keyboard"
+        ]
+      ],
+      "dir": "4",
+      "handed": "2026-12-13T20:11:59.101Z",
+      "at": "2026-12-14T03:37:04.647Z",
+      "source": "73ac0744350c018a4d1ebf4837adf8e9162352adf475e8cf4760380ad3125459"
+    },
+    {
+      "title": "Keep the preview and image viewer usable",
+      "text": "The menu preview stays above overlapping cards so every row remains reachable. Escape returns keyboard focus to the menu button when it closes a focused preview. Full-screen image viewers keep keyboard input when the sidebar shortcut is pressed.",
+      "chapters": [
+        [
+          0,
+          "The preview stays above the card"
+        ],
+        [
+          10.44,
+          "Escape returns focus to the menu button"
+        ],
+        [
+          22.68,
+          "The image viewer keeps the keyboard"
+        ]
+      ],
+      "dir": "5",
+      "handed": "2026-12-13T20:32:55.579Z",
+      "at": "2026-12-14T03:37:04.647Z",
+      "source": "69d944f57270eaa5430c93c9f6e4729656648169e94d72fcd7167469945cea6c"
+    },
+    {
+      "title": "Keep focus when the sidebar becomes a dropdown",
+      "text": "Narrowing a locked sidebar now moves keyboard focus to the new menu button. This works from Close, menu entries, inner pages and the resize grip, so keyboard navigation can continue. Focus elsewhere in the project stays where it was.",
+      "chapters": [
+        [
+          0,
+          "Focus follows the narrower layout"
+        ],
+        [
+          13.35,
+          "Inner pages keep their place too"
+        ]
+      ],
+      "dir": "6",
+      "handed": "2026-12-13T21:05:24.308Z",
+      "at": "2026-12-14T03:37:04.647Z",
+      "source": "d3c471770e364feb55f565555059d8dd0cd74a0da709b915a3722873612ec76e"
+    },
+    {
+      "title": "Keep Close and keyboard focus within reach",
+      "text": "The sidebar’s Close control stays visible while long lists scroll. Starting work elsewhere cancels a pending sidebar focus move, keeping the cursor where it belongs. Escape closes the active dialog before dismissing a sidebar preview underneath it.",
+      "chapters": [
+        [
+          0,
+          "Close stays visible while scrolling"
+        ],
+        [
+          10.15,
+          "New work cancels a delayed focus handoff"
+        ],
+        [
+          23.92,
+          "Escape closes the active dialog first"
+        ]
+      ],
+      "dir": "7",
+      "handed": "2026-12-13T21:33:41.353Z",
+      "at": "2026-12-14T03:37:04.647Z",
+      "source": "2daed64550f52aca6cbff9f5e489f9f13db21ce96f09002b54593e3b1a5be3bd"
+    }
+  ]
+}

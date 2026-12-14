@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.352 --> 00:00:09.312
+Until now, a card link typed into a description showed a flag for every priority, while the card itself shows a shape: a diamond for high, a double diamond for critical.
+
+00:00:10.267 --> 00:00:27.507
+Now the editor renders the same card-link pill as the rest of Seismic. Typing a slash and a few letters picks a card, and its pill shows the state dot, the title, and the priority shape: a diamond for high, a double diamond with an exclamation mark for critical, a dashed circle for trivial.
+
+00:00:28.461 --> 00:00:35.901
+Editing around the pills works as before: the caret steps over a pill as one piece, and pasted text lands where the caret is.
+
+00:00:36.853 --> 00:00:48.133
+Backspace next to a pill no longer deletes it at once. The first press selects the pill and rings it. Only a second press deletes it, so a pill is not lost to one key too many.
+
+00:00:49.084 --> 00:00:59.124
+Pills can be selected along with the text around them. Copying puts each pill on the clipboard as its card name in double asterisks, as the note box shows once it is pasted there.
+
+00:01:00.078 --> 00:01:08.518
+When a linked card gets another priority, its pill follows at once. Payment form goes down to low, and its pill shows the circle.
+
+00:01:09.472 --> 00:01:14.912
+Card links in a conversation are the same component, so the pill looks the same there as in the editor.
+
+00:01:15.865 --> 00:01:21.225
+One pill now shows a linked card everywhere, with the same priority shape as the card itself.

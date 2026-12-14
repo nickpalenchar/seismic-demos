@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.351 --> 00:00:08.271
+When Seismic flagged a possible duplicate, long card descriptions were clipped off with no way to scroll, and neither card showed its current status.
+
+00:00:09.225 --> 00:00:23.665
+Opening the same card now shows each card’s status beside its heading: this card is Planned, and the existing card is Working. Scrolling inside either card reveals the rest of its description while the heading and status stay pinned at the top.
+
+00:00:24.618 --> 00:00:36.498
+Opening another duplicate pair shows the existing card is already Demo ready, styled in orange. Every card’s status is visible right in the comparison, and longer content scrolls cleanly in place.

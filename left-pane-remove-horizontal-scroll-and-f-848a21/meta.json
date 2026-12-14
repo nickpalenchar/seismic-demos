@@ -1,0 +1,40 @@
+{
+  "title": "Left menu: no sideways scroll, Configure on the menu's glass",
+  "text": "The left menu used to scroll sideways into empty space, and its Configure section sat in a lighter, almost white box. Now the menu only scrolls up and down, and Configure has the same glass as the rest of the menu. Configure stays pinned to the bottom while the list above it scrolls.",
+  "chapters": [
+    [
+      0,
+      "Before: the menu scrolls sideways"
+    ],
+    [
+      14,
+      "After: Configure matches the menu"
+    ],
+    [
+      24.87,
+      "After: no sideways scroll"
+    ]
+  ],
+  "pr": null,
+  "first": "2026-12-02T01:51:02.868Z",
+  "at": "2026-12-02T01:51:02.868Z",
+  "source": "1da8428d8bb2b3bc45e44c2a35256deb8fb44b349784d8e769f4c1d3bfaa860b",
+  "language": "en",
+  "by": "Nick Palenchar",
+  "more": [
+    {
+      "title": "Left menu: Appearance fits at every width",
+      "text": "When the left menu is narrow, the choices on its Appearance page stack. They sit side by side only once all three fit on one line, so none is ever cut off at the menu's edge.",
+      "chapters": [
+        [
+          0,
+          "Appearance while the menu is resized"
+        ]
+      ],
+      "dir": "2",
+      "handed": "2026-12-01T17:31:45.796Z",
+      "at": "2026-12-02T01:51:02.868Z",
+      "source": "3af9e37df5d03750140c2a6efc3573b5c463e708348a6269ef3e05b7ef527f21"
+    }
+  ]
+}

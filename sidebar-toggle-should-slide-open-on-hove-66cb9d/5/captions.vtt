@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.352 --> 00:00:09.832
+In this smaller window, the menu preview overlaps the open card. The menu now stays above it, so the pointer can reach the full width of its rows without falling through to the card.
+
+00:00:10.787 --> 00:00:22.067
+Opening Inbox puts keyboard focus inside the preview. Escape now closes the preview and returns focus to its menu button. The card stays open, and Tab continues from that button.
+
+00:00:23.028 --> 00:00:35.588
+The artifact image opens at full size. Pressing the menu shortcut leaves focus on the image viewer’s Close button, and Tab stays there too. After the viewer closes, the same shortcut opens the menu normally.

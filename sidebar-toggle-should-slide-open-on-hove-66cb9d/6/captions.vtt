@@ -1,0 +1,7 @@
+WEBVTT
+
+00:00:00.351 --> 00:00:12.751
+The sidebar is locked open, with keyboard focus on Close. Narrowing the window replaces the sidebar with a dropdown button. Focus now follows that new button, ready to open the menu with Enter.
+
+00:00:13.703 --> 00:00:25.543
+The same handoff works from inside the sidebar. After widening the window, Configure agents opens with focus on its Back button. Narrowing again returns focus to the menu button, and Tab continues from there.

@@ -1,0 +1,48 @@
+{
+  "title": "One card-link pill everywhere",
+  "text": "Card links typed into a card's description now look exactly like card links in conversations: a state dot, the card's title, and its priority as the same shape the card itself shows, instead of a flag. A first Backspace next to a link selects it with a ring and only a second one deletes it, so a link isn't lost by accident. Copying text with card links puts each one on the clipboard as the card's name in double asterisks, and a link updates as soon as its card's priority changes.",
+  "chapters": [
+    [
+      0,
+      "Before: a flag in the editor"
+    ],
+    [
+      9.92,
+      "Typing card links"
+    ],
+    [
+      28.11,
+      "Caret and paste"
+    ],
+    [
+      36.5,
+      "Backspace selects first"
+    ],
+    [
+      48.73,
+      "Copying pills"
+    ],
+    [
+      59.73,
+      "Pills follow their card"
+    ],
+    [
+      69.12,
+      "The same pill in the conversation"
+    ],
+    [
+      75.52,
+      "Recap"
+    ]
+  ],
+  "pr": null,
+  "commit": {
+    "url": "https://github.com/nickpalenchar/seismic/compare/72f160d898c806e5b22f896c8749fb7bf1f70332...272ed847b3be34031841db21d3c9db7f672fa1c8",
+    "several": true
+  },
+  "first": "2026-12-14T03:39:08.668Z",
+  "at": "2026-12-14T03:39:08.668Z",
+  "source": "cd0850130179be5f9d0a51f409a1b1c94e8618a49a6df517fe33427a63a7897f",
+  "language": "en",
+  "by": "Nick Palenchar"
+}

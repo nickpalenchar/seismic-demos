@@ -1,0 +1,28 @@
+{
+  "title": "Scrollable cards and status badges in possible duplicate comparisons",
+  "text": "When Seismic flags a possible duplicate, both cards in the side-by-side comparison now scroll vertically when their description or screenshots exceed the preview height, while each card's heading and status stay pinned at the top. Each card also displays a colour-coded status badge—such as Planned, Working, Demo ready, Reviewing, or In PR—so you can immediately see where both tasks stand before merging or dismissing the suggestion.",
+  "chapters": [
+    [
+      0,
+      "Before: clipped text and no card status"
+    ],
+    [
+      8.88,
+      "Status badges and scrollable card bodies"
+    ],
+    [
+      24.27,
+      "Other card states stand out at a glance"
+    ]
+  ],
+  "pr": null,
+  "commit": {
+    "url": "https://github.com/nickpalenchar/seismic/compare/4ee83890f07e38e668a4e6c388b58dcdf3f07678...813ad849a7f89c755e262190bddb3c4f8b4f4250",
+    "several": true
+  },
+  "first": "2026-12-13T19:56:03.822Z",
+  "at": "2026-12-13T19:56:03.822Z",
+  "source": "d867ed98ffe48aeee07f0909dbe2a2473ac163ddb34a0814810a683b79c0f2c3",
+  "language": "en",
+  "by": "Nick Palenchar"
+}
